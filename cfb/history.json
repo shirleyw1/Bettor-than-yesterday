@@ -2362,7 +2362,7 @@
   "team": "Wisconsin",
   "line": -7.0,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|ml|401858543",
@@ -2395,7 +2395,7 @@
   "team": "Northwestern",
   "line": null,
   "ml": -142,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401862842|Jackson Gutierrez",
@@ -2406,7 +2406,7 @@
   "team": "Navy",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401858312|Nate Sheppard",
@@ -2450,7 +2450,7 @@
   "team": "Memphis",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401860926|Dylan Riley",
@@ -2472,7 +2472,7 @@
   "team": "Florida",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401856878|Aiden Flora",
@@ -2527,7 +2527,7 @@
   "team": "Utah",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|spread|401858538",
@@ -2549,7 +2549,7 @@
   "team": "Northwestern",
   "line": -2.5,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401858314|Nolan James Jr.",
@@ -2560,7 +2560,7 @@
   "team": "Notre Dame",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401862837|Easton Messer",
@@ -2569,6 +2569,160 @@
   "gid": 401862837,
   "pick": "Easton Messer",
   "team": "Florida Atlantic",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|spread|401856763",
+  "week": 13,
+  "type": "spread",
+  "gid": 401856763,
+  "pick": "Missouri +1.5",
+  "team": "Missouri",
+  "line": 1.5,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|spread|401856765",
+  "week": 13,
+  "type": "spread",
+  "gid": 401856765,
+  "pick": "Tennessee -13.5",
+  "team": "Tennessee",
+  "line": -13.5,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|spread|401860929",
+  "week": 13,
+  "type": "spread",
+  "gid": 401860929,
+  "pick": "San Diego State +3.5",
+  "team": "San Diego State",
+  "line": 3.5,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|ml|401858542",
+  "week": 13,
+  "type": "ml",
+  "gid": 401858542,
+  "pick": "Michigan State -135",
+  "team": "Michigan State",
+  "line": null,
+  "ml": -135,
+  "result": null
+ },
+ {
+  "k": "13|ml|401864548",
+  "week": 13,
+  "type": "ml",
+  "gid": 401864548,
+  "pick": "Nevada +170",
+  "team": "Nevada",
+  "line": null,
+  "ml": 170,
+  "result": null
+ },
+ {
+  "k": "13|td|401856765|DeSean Bishop",
+  "week": 13,
+  "type": "td",
+  "gid": 401856765,
+  "pick": "DeSean Bishop",
+  "team": "Tennessee",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|td|401858538|Charlie Becker",
+  "week": 13,
+  "type": "td",
+  "gid": 401858538,
+  "pick": "Charlie Becker",
+  "team": "Indiana",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|td|401864547|Devon Rice",
+  "week": 13,
+  "type": "td",
+  "gid": 401864547,
+  "pick": "Devon Rice",
+  "team": "Hawai'i",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|td|401860926|Rasean Jones",
+  "week": 13,
+  "type": "td",
+  "gid": 401860926,
+  "pick": "Rasean Jones",
+  "team": "Boise State",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|td|401862843|Jahiem White",
+  "week": 13,
+  "type": "td",
+  "gid": 401862843,
+  "pick": "Jahiem White",
+  "team": "North Texas",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|td|401858542|Jaziun Patterson",
+  "week": 13,
+  "type": "td",
+  "gid": 401858542,
+  "pick": "Jaziun Patterson",
+  "team": "Michigan State",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|td|401856877|Caleb Hawkins",
+  "week": 13,
+  "type": "td",
+  "gid": 401856877,
+  "pick": "Caleb Hawkins",
+  "team": "Oklahoma State",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|td|401858538|Nick Marsh",
+  "week": 13,
+  "type": "td",
+  "gid": 401858538,
+  "pick": "Nick Marsh",
+  "team": "Indiana",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "13|td|401860927|Jesse Legree",
+  "week": 13,
+  "type": "td",
+  "gid": 401860927,
+  "pick": "Jesse Legree",
+  "team": "Oregon State",
   "line": null,
   "ml": null,
   "result": null
