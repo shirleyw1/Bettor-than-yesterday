@@ -2318,7 +2318,7 @@
   "team": "UCLA",
   "line": 7.0,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|spread|401866472",
@@ -2340,7 +2340,7 @@
   "team": "North Texas",
   "line": -4.5,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|spread|401856875",
@@ -2351,7 +2351,7 @@
   "team": "UCF",
   "line": 2.5,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|spread|401858544",
@@ -2373,7 +2373,7 @@
   "team": "UCLA",
   "line": null,
   "ml": 210,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|ml|401862843",
@@ -2384,7 +2384,7 @@
   "team": "North Texas",
   "line": null,
   "ml": -175,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|ml|401858537",
@@ -2417,7 +2417,7 @@
   "team": "Duke",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401862840|A'Marion Peterson",
@@ -2439,7 +2439,7 @@
   "team": "Army",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401862838|Jaylin Carter",
@@ -2461,7 +2461,7 @@
   "team": "Boise State",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401856759|Jadan Baugh",
@@ -2483,7 +2483,7 @@
   "team": "Iowa State",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401858316|Micah Ford",
@@ -2494,7 +2494,7 @@
   "team": "Stanford",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401856876|Bear Bachmeier",
@@ -2505,7 +2505,7 @@
   "team": "BYU",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|ml|401858316",
@@ -2516,7 +2516,7 @@
   "team": "Stanford",
   "line": null,
   "ml": 260,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401856880|Wayshawn Parker",
@@ -2538,7 +2538,7 @@
   "team": "Purdue",
   "line": 23.5,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|spread|401858537",
@@ -2571,7 +2571,7 @@
   "team": "Florida Atlantic",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|spread|401856763",
@@ -2582,7 +2582,7 @@
   "team": "Missouri",
   "line": 1.5,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|spread|401856765",
@@ -2593,7 +2593,7 @@
   "team": "Tennessee",
   "line": -13.5,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|spread|401860929",
@@ -2604,7 +2604,7 @@
   "team": "San Diego State",
   "line": 3.5,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|ml|401858542",
@@ -2615,7 +2615,7 @@
   "team": "Michigan State",
   "line": null,
   "ml": -135,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|ml|401864548",
@@ -2626,7 +2626,7 @@
   "team": "Nevada",
   "line": null,
   "ml": 170,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|td|401856765|DeSean Bishop",
@@ -2637,7 +2637,7 @@
   "team": "Tennessee",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|td|401858538|Charlie Becker",
@@ -2648,7 +2648,7 @@
   "team": "Indiana",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401864547|Devon Rice",
@@ -2659,7 +2659,7 @@
   "team": "Hawai'i",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401860926|Rasean Jones",
@@ -2670,7 +2670,7 @@
   "team": "Boise State",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401862843|Jahiem White",
@@ -2681,7 +2681,7 @@
   "team": "North Texas",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|td|401858542|Jaziun Patterson",
@@ -2692,7 +2692,7 @@
   "team": "Michigan State",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "13|td|401856877|Caleb Hawkins",
@@ -2703,7 +2703,7 @@
   "team": "Oklahoma State",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401858538|Nick Marsh",
@@ -2714,7 +2714,7 @@
   "team": "Indiana",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "13|td|401860927|Jesse Legree",
@@ -2723,6 +2723,182 @@
   "gid": 401860927,
   "pick": "Jesse Legree",
   "team": "Oregon State",
+  "line": null,
+  "ml": null,
+  "result": "W"
+ },
+ {
+  "k": "14|spread|401869534",
+  "week": 14,
+  "type": "spread",
+  "gid": 401869534,
+  "pick": "UCLA +14",
+  "team": "UCLA",
+  "line": 14.0,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|spread|401869532",
+  "week": 14,
+  "type": "spread",
+  "gid": 401869532,
+  "pick": "North Texas +7.5",
+  "team": "North Texas",
+  "line": 7.5,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|spread|401869536",
+  "week": 14,
+  "type": "spread",
+  "gid": 401869536,
+  "pick": "Buffalo +7.5",
+  "team": "Buffalo",
+  "line": 7.5,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|ml|401869534",
+  "week": 14,
+  "type": "ml",
+  "gid": 401869534,
+  "pick": "UCLA +460",
+  "team": "UCLA",
+  "line": null,
+  "ml": 460,
+  "result": null
+ },
+ {
+  "k": "14|ml|401869532",
+  "week": 14,
+  "type": "ml",
+  "gid": 401869532,
+  "pick": "North Texas +245",
+  "team": "North Texas",
+  "line": null,
+  "ml": 245,
+  "result": null
+ },
+ {
+  "k": "14|ml|401869536",
+  "week": 14,
+  "type": "ml",
+  "gid": 401869536,
+  "pick": "Buffalo +255",
+  "team": "Buffalo",
+  "line": null,
+  "ml": 255,
+  "result": null
+ },
+ {
+  "k": "14|td|401869532|A'Marion Peterson",
+  "week": 14,
+  "type": "td",
+  "gid": 401869532,
+  "pick": "A'Marion Peterson",
+  "team": "UTSA",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869542|Dylan Riley",
+  "week": 14,
+  "type": "td",
+  "gid": 401869542,
+  "pick": "Dylan Riley",
+  "team": "Boise State",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869535|Kam Davis",
+  "week": 14,
+  "type": "td",
+  "gid": 401869535,
+  "pick": "Kam Davis",
+  "team": "Liberty",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869533|Wayshawn Parker",
+  "week": 14,
+  "type": "td",
+  "gid": 401869533,
+  "pick": "Wayshawn Parker",
+  "team": "Utah",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869534|Charlie Becker",
+  "week": 14,
+  "type": "td",
+  "gid": 401869534,
+  "pick": "Charlie Becker",
+  "team": "Indiana",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869532|Jahiem White",
+  "week": 14,
+  "type": "td",
+  "gid": 401869532,
+  "pick": "Jahiem White",
+  "team": "North Texas",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869536|Connor Walendzak",
+  "week": 14,
+  "type": "td",
+  "gid": 401869536,
+  "pick": "Connor Walendzak",
+  "team": "Toledo",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869533|Braden Pegan",
+  "week": 14,
+  "type": "td",
+  "gid": 401869533,
+  "pick": "Braden Pegan",
+  "team": "Utah",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869542|Rasean Jones",
+  "week": 14,
+  "type": "td",
+  "gid": 401869542,
+  "pick": "Rasean Jones",
+  "team": "Boise State",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401858318|Mark Fletcher Jr.",
+  "week": 14,
+  "type": "td",
+  "gid": 401858318,
+  "pick": "Mark Fletcher Jr.",
+  "team": "Miami",
   "line": null,
   "ml": null,
   "result": null

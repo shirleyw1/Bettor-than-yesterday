@@ -1,340 +1,263 @@
 {
- "updated": "2026-11-28T20:50+00:00",
- "week": 13,
+ "updated": "2026-11-29T21:14+00:00",
+ "week": 14,
  "spread": [
   {
-   "game": "UAB @ North Texas",
-   "pick": "North Texas -2.5",
-   "edge": 3.3,
-   "start": "2026-11-28T21:00:00.000Z",
-   "gid": 401862843,
+   "game": "Indiana @ UCLA",
+   "pick": "UCLA +14",
+   "edge": 3.4,
+   "start": "2026-12-06T01:00:00.000Z",
+   "gid": 401869534,
+   "team": "UCLA",
+   "line": 14.0
+  },
+  {
+   "game": "North Texas @ UTSA",
+   "pick": "North Texas +7.5",
+   "edge": 2.3,
+   "start": "2026-12-06T01:00:00.000Z",
+   "gid": 401869532,
    "team": "North Texas",
-   "line": -2.5
+   "line": 7.5
   },
   {
-   "game": "Purdue @ Indiana",
-   "pick": "Purdue +23.5",
-   "edge": 2.4,
-   "start": "2026-11-29T00:00:00.000Z",
-   "gid": 401858538,
-   "team": "Purdue",
-   "line": 23.5
-  },
-  {
-   "game": "Oklahoma @ Missouri",
-   "pick": "Missouri +1.5",
-   "edge": 2.2,
-   "start": "2026-11-28T21:15:00.000Z",
-   "gid": 401856763,
-   "team": "Missouri",
-   "line": 1.5
-  },
-  {
-   "game": "Tennessee @ Vanderbilt",
-   "pick": "Tennessee -13.5",
-   "edge": 1.9,
-   "start": "2026-11-29T00:00:00.000Z",
-   "gid": 401856765,
-   "team": "Tennessee",
-   "line": -13.5
-  },
-  {
-   "game": "San Diego State @ Washington State",
-   "pick": "San Diego State +3.5",
-   "edge": 1.6,
-   "start": "2026-11-28T23:30:00.000Z",
-   "gid": 401860929,
-   "team": "San Diego State",
-   "line": 3.5
-  },
-  {
-   "game": "Arizona State @ Arizona",
-   "pick": "Arizona -9.5",
-   "edge": 1.5,
-   "start": "2026-11-29T02:00:00.000Z",
-   "gid": 401856873,
-   "team": "Arizona",
-   "line": -9.5
-  },
-  {
-   "game": "Sacramento State @ Hawai'i",
-   "pick": "Hawai'i -13.5",
-   "edge": 1.5,
-   "start": "2026-11-29T04:00:00.000Z",
-   "gid": 401864547,
-   "team": "Hawai'i",
-   "line": -13.5
+   "game": "Toledo @ Buffalo",
+   "pick": "Buffalo +7.5",
+   "edge": 1.8,
+   "start": "2026-12-05T17:00:00.000Z",
+   "gid": 401869536,
+   "team": "Buffalo",
+   "line": 7.5
   }
  ],
  "ml": [
   {
-   "game": "UAB @ North Texas",
-   "pick": "North Texas -135",
-   "ev": 16.1,
-   "p": 67,
-   "start": "2026-11-28T21:00:00.000Z",
-   "gid": 401862843,
+   "game": "Indiana @ UCLA",
+   "pick": "UCLA +460",
+   "ev": 21.4,
+   "p": 22,
+   "start": "2026-12-06T01:00:00.000Z",
+   "gid": 401869534,
+   "team": "UCLA",
+   "ml": 460
+  },
+  {
+   "game": "North Texas @ UTSA",
+   "pick": "North Texas +245",
+   "ev": 20.4,
+   "p": 35,
+   "start": "2026-12-06T01:00:00.000Z",
+   "gid": 401869532,
    "team": "North Texas",
-   "ml": -135
+   "ml": 245
   },
   {
-   "game": "Michigan State @ Rutgers",
-   "pick": "Michigan State -135",
-   "ev": 6.0,
-   "p": 61,
-   "start": "2026-11-28T21:15:00.000Z",
-   "gid": 401858542,
-   "team": "Michigan State",
-   "ml": -135
+   "game": "Toledo @ Buffalo",
+   "pick": "Buffalo +255",
+   "ev": 19.3,
+   "p": 34,
+   "start": "2026-12-05T17:00:00.000Z",
+   "gid": 401869536,
+   "team": "Buffalo",
+   "ml": 255
   },
   {
-   "game": "Nevada @ UNLV",
-   "pick": "Nevada +170",
-   "ev": 5.6,
-   "p": 39,
-   "start": "2026-11-29T02:00:00.000Z",
-   "gid": 401864548,
-   "team": "Nevada",
-   "ml": 170
-  },
-  {
-   "game": "San Diego State @ Washington State",
-   "pick": "San Diego State +136",
-   "ev": 4.9,
-   "p": 44,
-   "start": "2026-11-28T23:30:00.000Z",
-   "gid": 401860929,
-   "team": "San Diego State",
+   "game": "Wake Forest @ Miami",
+   "pick": "Wake Forest +136",
+   "ev": 2.0,
+   "p": 43,
+   "start": "2026-12-05T17:00:00.000Z",
+   "gid": 401858318,
+   "team": "Wake Forest",
    "ml": 136
   },
   {
-   "game": "Arizona State @ Arizona",
-   "pick": "Arizona -325",
-   "ev": 3.6,
-   "p": 79,
-   "start": "2026-11-29T02:00:00.000Z",
-   "gid": 401856873,
-   "team": "Arizona",
-   "ml": -325
+   "game": "Texas @ Georgia",
+   "pick": "Texas +270",
+   "ev": 0.5,
+   "p": 27,
+   "start": "2026-12-05T21:00:00.000Z",
+   "gid": 401869545,
+   "team": "Texas",
+   "ml": 270
   }
  ],
  "td": [
   {
-   "player": "Dylan Riley",
-   "team": "Boise State",
-   "game": "Boise State @ Colorado State",
-   "p": 76,
-   "fair": "-320",
-   "gid": 401860926
+   "player": "A'Marion Peterson",
+   "team": "UTSA",
+   "game": "North Texas @ UTSA",
+   "p": 73,
+   "fair": "-269",
+   "gid": 401869532
   },
   {
-   "player": "DeSean Bishop",
-   "team": "Tennessee",
-   "game": "Tennessee @ Vanderbilt",
-   "p": 68,
-   "fair": "-210",
-   "gid": 401856765
+   "player": "Dylan Riley",
+   "team": "Boise State",
+   "game": "San Diego State @ Boise State",
+   "p": 69,
+   "fair": "-226",
+   "gid": 401869542
+  },
+  {
+   "player": "Kam Davis",
+   "team": "Liberty",
+   "game": "Jacksonville State @ Liberty",
+   "p": 59,
+   "fair": "-147",
+   "gid": 401869535
+  },
+  {
+   "player": "Wayshawn Parker",
+   "team": "Utah",
+   "game": "Texas Tech @ Utah",
+   "p": 58,
+   "fair": "-138",
+   "gid": 401869533
   },
   {
    "player": "Charlie Becker",
    "team": "Indiana",
-   "game": "Purdue @ Indiana",
-   "p": 68,
-   "fair": "-209",
-   "gid": 401858538
-  },
-  {
-   "player": "Devon Rice",
-   "team": "Hawai'i",
-   "game": "Sacramento State @ Hawai'i",
-   "p": 66,
-   "fair": "-195",
-   "gid": 401864547
-  },
-  {
-   "player": "Rasean Jones",
-   "team": "Boise State",
-   "game": "Boise State @ Colorado State",
-   "p": 63,
-   "fair": "-170",
-   "gid": 401860926
+   "game": "Indiana @ UCLA",
+   "p": 58,
+   "fair": "-139",
+   "gid": 401869534
   },
   {
    "player": "Jahiem White",
    "team": "North Texas",
-   "game": "UAB @ North Texas",
-   "p": 62,
-   "fair": "-161",
-   "gid": 401862843
+   "game": "North Texas @ UTSA",
+   "p": 57,
+   "fair": "-135",
+   "gid": 401869532
   },
   {
-   "player": "Jaziun Patterson",
-   "team": "Michigan State",
-   "game": "Michigan State @ Rutgers",
-   "p": 61,
-   "fair": "-155",
-   "gid": 401858542
+   "player": "Connor Walendzak",
+   "team": "Toledo",
+   "game": "Toledo @ Buffalo",
+   "p": 53,
+   "fair": "-111",
+   "gid": 401869536
   },
   {
-   "player": "Caleb Hawkins",
-   "team": "Oklahoma State",
-   "game": "Kansas @ Oklahoma State",
-   "p": 61,
-   "fair": "-154",
-   "gid": 401856877
+   "player": "Braden Pegan",
+   "team": "Utah",
+   "game": "Texas Tech @ Utah",
+   "p": 52,
+   "fair": "-110",
+   "gid": 401869533
   },
   {
-   "player": "Nick Marsh",
-   "team": "Indiana",
-   "game": "Purdue @ Indiana",
-   "p": 60,
-   "fair": "-152",
-   "gid": 401858538
+   "player": "Rasean Jones",
+   "team": "Boise State",
+   "game": "San Diego State @ Boise State",
+   "p": 52,
+   "fair": "-109",
+   "gid": 401869542
   },
   {
-   "player": "Jesse Legree",
-   "team": "Oregon State",
-   "game": "Oregon State @ Fresno State",
-   "p": 60,
-   "fair": "-149",
-   "gid": 401860927
+   "player": "Mark Fletcher Jr.",
+   "team": "Miami",
+   "game": "Wake Forest @ Miami",
+   "p": 52,
+   "fair": "-109",
+   "gid": 401858318
   },
   {
-   "player": "Davian Jackson",
-   "team": "Texas State",
-   "game": "Texas State @ Utah State",
-   "p": 59,
-   "fair": "-146",
-   "gid": 401860928
+   "player": "Messiah Burch",
+   "team": "Buffalo",
+   "game": "Toledo @ Buffalo",
+   "p": 51,
+   "fair": "-103",
+   "gid": 401869536
   },
   {
-   "player": "Bryson Donelson",
-   "team": "Fresno State",
-   "game": "Oregon State @ Fresno State",
-   "p": 56,
-   "fair": "-126",
-   "gid": 401860927
+   "player": "Chance Morrow",
+   "team": "Buffalo",
+   "game": "Toledo @ Buffalo",
+   "p": 51,
+   "fair": "-103",
+   "gid": 401869536
   },
   {
-   "player": "Kirby Vorhees",
-   "team": "Washington State",
-   "game": "San Diego State @ Washington State",
-   "p": 55,
-   "fair": "-120",
-   "gid": 401860929
+   "player": "Malachi Toney",
+   "team": "Miami",
+   "game": "Wake Forest @ Miami",
+   "p": 50,
+   "fair": "+102",
+   "gid": 401858318
   },
   {
-   "player": "Isaiah Mizell",
-   "team": "Arizona",
-   "game": "Arizona State @ Arizona",
-   "p": 55,
-   "fair": "-123",
-   "gid": 401856873
+   "player": "Devon Dampier",
+   "team": "Utah",
+   "game": "Texas Tech @ Utah",
+   "p": 49,
+   "fair": "+103",
+   "gid": 401869533
   },
   {
-   "player": "Roderick Robinson II",
-   "team": "UAB",
-   "game": "UAB @ North Texas",
-   "p": 54,
-   "fair": "-116",
-   "gid": 401862843
+   "player": "J'Koby Williams",
+   "team": "Texas Tech",
+   "game": "Texas Tech @ Utah",
+   "p": 49,
+   "fair": "+103",
+   "gid": 401869533
   }
  ],
  "cheats": [
   {
-   "game": "UAB @ North Texas",
-   "start": "2026-11-28T21:00:00.000Z",
-   "line": "North Texas -2.5",
+   "game": "Louisiana Tech @ Georgia Southern",
+   "start": "2026-12-05T00:00:00.000Z",
+   "line": "Georgia Southern -3.0",
+   "total": 51.5,
+   "codes": [
+    "Toss-up: the moneyline price matters more than the side."
+   ]
+  },
+  {
+   "game": "Texas Tech @ Utah",
+   "start": "2026-12-05T01:00:00.000Z",
+   "line": "Utah -2.5",
+   "total": 61.5,
+   "codes": [
+    "Toss-up: the moneyline price matters more than the side."
+   ]
+  },
+  {
+   "game": "Wake Forest @ Miami",
+   "start": "2026-12-05T17:00:00.000Z",
+   "line": "Miami -3",
+   "total": 58.5,
+   "codes": [
+    "Toss-up: the moneyline price matters more than the side."
+   ]
+  },
+  {
+   "game": "Texas @ Georgia",
+   "start": "2026-12-05T21:00:00.000Z",
+   "line": "Georgia -9.5",
    "total": 44.5,
    "codes": [
+    "Grinder: points are scarce, rushing TDs beat receiving TDs."
+   ]
+  },
+  {
+   "game": "Indiana @ UCLA",
+   "start": "2026-12-06T01:00:00.000Z",
+   "line": "Indiana -14",
+   "total": 39.5,
+   "codes": [
     "Grinder: points are scarce, rushing TDs beat receiving TDs.",
-    "Toss-up: the moneyline price matters more than the side.",
     "Model and market split by 10 pts: trust the market first."
    ]
   },
   {
-   "game": "Michigan State @ Rutgers",
-   "start": "2026-11-28T21:15:00.000Z",
-   "line": "Michigan State -2.5",
-   "total": 45.5,
-   "codes": [
-    "Toss-up: the moneyline price matters more than the side."
-   ]
-  },
-  {
-   "game": "Oklahoma @ Missouri",
-   "start": "2026-11-28T21:15:00.000Z",
-   "line": "Oklahoma -1.5",
-   "total": 41.5,
-   "codes": [
-    "Grinder: points are scarce, rushing TDs beat receiving TDs.",
-    "Toss-up: the moneyline price matters more than the side.",
-    "Model and market split by 6 pts: trust the market first."
-   ]
-  },
-  {
-   "game": "Boise State @ Colorado State",
-   "start": "2026-11-28T23:00:00.000Z",
-   "line": "Boise State -21",
-   "total": 77.5,
-   "codes": [
-    "Shootout total: both offenses get a TD bump.",
-    "Blowout risk: backups get garbage-time carries, and big spreads are coin flips."
-   ]
-  },
-  {
-   "game": "Kansas @ Oklahoma State",
-   "start": "2026-11-28T23:15:00.000Z",
-   "line": "Oklahoma State -5.5",
-   "total": 65.5,
-   "codes": [
-    "Shootout total: both offenses get a TD bump."
-   ]
-  },
-  {
-   "game": "Tennessee @ Vanderbilt",
-   "start": "2026-11-29T00:00:00.000Z",
-   "line": "Tennessee -13.5",
-   "total": 42.5,
-   "codes": [
-    "Grinder: points are scarce, rushing TDs beat receiving TDs."
-   ]
-  },
-  {
-   "game": "Purdue @ Indiana",
-   "start": "2026-11-29T00:00:00.000Z",
-   "line": "Indiana -23.5",
+   "game": "North Texas @ UTSA",
+   "start": "2026-12-06T01:00:00.000Z",
+   "line": "UTSA -7.5",
    "total": 52.5,
    "codes": [
-    "Blowout risk: backups get garbage-time carries, and big spreads are coin flips.",
-    "Model and market split by 7 pts: trust the market first."
-   ]
-  },
-  {
-   "game": "Nevada @ UNLV",
-   "start": "2026-11-29T02:00:00.000Z",
-   "line": "UNLV -4.5",
-   "total": 44.5,
-   "codes": [
-    "Grinder: points are scarce, rushing TDs beat receiving TDs."
-   ]
-  },
-  {
-   "game": "Oregon State @ Fresno State",
-   "start": "2026-11-29T03:00:00.000Z",
-   "line": "Fresno State -1.5",
-   "total": 59.5,
-   "codes": [
-    "Toss-up: the moneyline price matters more than the side."
-   ]
-  },
-  {
-   "game": "Sacramento State @ Hawai'i",
-   "start": "2026-11-29T04:00:00.000Z",
-   "line": "Hawai'i -13.5",
-   "total": 39.5,
-   "codes": [
-    "Grinder: points are scarce, rushing TDs beat receiving TDs."
+    "Model and market split by 6 pts: trust the market first."
    ]
   }
  ]
