@@ -1,85 +1,76 @@
 {
- "updated": "2026-12-03T15:46+00:00",
+ "updated": "2026-12-04T21:26+00:00",
  "week": 14,
  "spread": [
   {
    "game": "UCLA @ Indiana",
-   "pick": "Indiana +14",
-   "edge": 6.4,
+   "pick": "UCLA +13.5",
+   "edge": 3.2,
    "start": "2026-12-06T01:00:00.000Z",
    "gid": 401869534,
-   "team": "Indiana",
-   "line": 14.0
-  },
-  {
-   "game": "North Texas @ UTSA",
-   "pick": "North Texas +6.5",
-   "edge": 1.9,
-   "start": "2026-12-06T01:00:00.000Z",
-   "gid": 401869532,
-   "team": "North Texas",
-   "line": 6.5
+   "team": "UCLA",
+   "line": 13.5
   },
   {
    "game": "Toledo @ Buffalo",
-   "pick": "Buffalo +7.5",
-   "edge": 1.8,
+   "pick": "Buffalo +8",
+   "edge": 2.0,
    "start": "2026-12-05T17:00:00.000Z",
    "gid": 401869536,
    "team": "Buffalo",
-   "line": 7.5
+   "line": 8.0
   }
  ],
  "ml": [
   {
    "game": "UCLA @ Indiana",
-   "pick": "Indiana +460",
-   "ev": 60.2,
-   "p": 29,
+   "pick": "UCLA +460",
+   "ev": 25.4,
+   "p": 22,
    "start": "2026-12-06T01:00:00.000Z",
    "gid": 401869534,
-   "team": "Indiana",
+   "team": "UCLA",
    "ml": 460
   },
   {
    "game": "Toledo @ Buffalo",
    "pick": "Buffalo +255",
-   "ev": 19.3,
-   "p": 34,
+   "ev": 16.2,
+   "p": 33,
    "start": "2026-12-05T17:00:00.000Z",
    "gid": 401869536,
    "team": "Buffalo",
    "ml": 255
   },
   {
-   "game": "North Texas @ UTSA",
-   "pick": "North Texas +215",
-   "ev": 15.6,
-   "p": 37,
-   "start": "2026-12-06T01:00:00.000Z",
-   "gid": 401869532,
-   "team": "North Texas",
-   "ml": 215
-  },
-  {
    "game": "Texas @ Georgia",
    "pick": "Texas +275",
-   "ev": 7.9,
-   "p": 29,
+   "ev": 14.2,
+   "p": 30,
    "start": "2026-12-05T21:00:00.000Z",
    "gid": 401869545,
    "team": "Texas",
    "ml": 275
   },
   {
+   "game": "North Texas @ UTSA",
+   "pick": "North Texas +170",
+   "ev": 9.0,
+   "p": 40,
+   "start": "2026-12-06T01:00:00.000Z",
+   "gid": 401869532,
+   "team": "North Texas",
+   "ml": 170
+  },
+  {
    "game": "Texas Tech @ Utah",
-   "pick": "Utah -135",
-   "ev": 4.3,
-   "p": 60,
+   "pick": "Utah -120",
+   "ev": 6.4,
+   "p": 58,
    "start": "2026-12-05T01:00:00.000Z",
    "gid": 401869533,
    "team": "Utah",
-   "ml": -135
+   "ml": -120
   }
  ],
  "td": [
@@ -87,8 +78,8 @@
    "player": "A'Marion Peterson",
    "team": "UTSA",
    "game": "North Texas @ UTSA",
-   "p": 74,
-   "fair": "-280",
+   "p": 75,
+   "fair": "-295",
    "gid": 401869532
   },
   {
@@ -100,51 +91,59 @@
    "gid": 401869542
   },
   {
-   "player": "Wayne Knight",
-   "team": "UCLA",
-   "game": "UCLA @ Indiana",
+   "player": "Jahiem White",
+   "team": "North Texas",
+   "game": "North Texas @ UTSA",
    "p": 62,
    "fair": "-166",
-   "gid": 401869534
+   "gid": 401869532
   },
   {
    "player": "Kam Davis",
    "team": "Liberty",
    "game": "Jacksonville State @ Liberty",
-   "p": 59,
-   "fair": "-147",
+   "p": 58,
+   "fair": "-139",
    "gid": 401869535
-  },
-  {
-   "player": "Jahiem White",
-   "team": "North Texas",
-   "game": "North Texas @ UTSA",
-   "p": 59,
-   "fair": "-146",
-   "gid": 401869532
   },
   {
    "player": "Wayshawn Parker",
    "team": "Utah",
    "game": "Texas Tech @ Utah",
    "p": 58,
-   "fair": "-138",
+   "fair": "-139",
    "gid": 401869533
+  },
+  {
+   "player": "Charlie Becker",
+   "team": "Indiana",
+   "game": "UCLA @ Indiana",
+   "p": 57,
+   "fair": "-131",
+   "gid": 401869534
   },
   {
    "player": "Scottre Humphrey",
    "team": "New Mexico",
    "game": "North Dakota State @ New Mexico",
    "p": 54,
-   "fair": "-117",
+   "fair": "-119",
    "gid": 401874049
+  },
+  {
+   "player": "Braden Pegan",
+   "team": "Utah",
+   "game": "Texas Tech @ Utah",
+   "p": 53,
+   "fair": "-111",
+   "gid": 401869533
   },
   {
    "player": "Connor Walendzak",
    "team": "Toledo",
    "game": "Toledo @ Buffalo",
    "p": 53,
-   "fair": "-113",
+   "fair": "-114",
    "gid": 401869536
   },
   {
@@ -156,19 +155,11 @@
    "gid": 401869542
   },
   {
-   "player": "Braden Pegan",
-   "team": "Utah",
-   "game": "Texas Tech @ Utah",
-   "p": 52,
-   "fair": "-110",
-   "gid": 401869533
-  },
-  {
    "player": "Mark Fletcher Jr.",
    "team": "Miami",
    "game": "Wake Forest @ Miami",
-   "p": 51,
-   "fair": "-104",
+   "p": 52,
+   "fair": "-106",
    "gid": 401858318
   },
   {
@@ -176,7 +167,7 @@
    "team": "Buffalo",
    "game": "Toledo @ Buffalo",
    "p": 51,
-   "fair": "-104",
+   "fair": "-103",
    "gid": 401869536
   },
   {
@@ -184,50 +175,42 @@
    "team": "Buffalo",
    "game": "Toledo @ Buffalo",
    "p": 51,
-   "fair": "-104",
-   "gid": 401869536
-  },
-  {
-   "player": "CJ Miller",
-   "team": "Toledo",
-   "game": "Toledo @ Buffalo",
-   "p": 50,
-   "fair": "+101",
+   "fair": "-103",
    "gid": 401869536
   },
   {
    "player": "Devon Dampier",
    "team": "Utah",
    "game": "Texas Tech @ Utah",
-   "p": 49,
-   "fair": "+103",
+   "p": 50,
+   "fair": "+102",
+   "gid": 401869533
+  },
+  {
+   "player": "J'Koby Williams",
+   "team": "Texas Tech",
+   "game": "Texas Tech @ Utah",
+   "p": 50,
+   "fair": "-101",
    "gid": 401869533
   }
  ],
  "cheats": [
   {
-   "game": "Louisiana Tech @ Georgia Southern",
-   "start": "2026-12-05T00:00:00.000Z",
-   "line": "Georgia Southern -3.0",
-   "total": 52.0,
-   "codes": [
-    "Toss-up: the moneyline price matters more than the side."
-   ]
-  },
-  {
    "game": "Texas Tech @ Utah",
    "start": "2026-12-05T01:00:00.000Z",
-   "line": "Utah -2.5",
-   "total": 61.5,
+   "line": "Utah -1.5",
+   "total": 62.5,
    "codes": [
+    "Shootout total: both offenses get a TD bump.",
     "Toss-up: the moneyline price matters more than the side."
    ]
   },
   {
    "game": "North Dakota State @ New Mexico",
    "start": "2026-12-05T02:00:00.000Z",
-   "line": "New Mexico -7",
-   "total": 39.5,
+   "line": "New Mexico -10.0",
+   "total": 38.0,
    "codes": [
     "Grinder: points are scarce, rushing TDs beat receiving TDs."
    ]
@@ -236,7 +219,7 @@
    "game": "Wake Forest @ Miami",
    "start": "2026-12-05T17:00:00.000Z",
    "line": "Miami -3",
-   "total": 56.5,
+   "total": 57.5,
    "codes": [
     "Toss-up: the moneyline price matters more than the side."
    ]
@@ -244,7 +227,7 @@
   {
    "game": "Texas @ Georgia",
    "start": "2026-12-05T21:00:00.000Z",
-   "line": "Georgia -8.5",
+   "line": "Georgia -7.5",
    "total": 43.5,
    "codes": [
     "Grinder: points are scarce, rushing TDs beat receiving TDs."
@@ -253,11 +236,11 @@
   {
    "game": "UCLA @ Indiana",
    "start": "2026-12-06T01:00:00.000Z",
-   "line": "UCLA -14",
+   "line": "Indiana -13.5",
    "total": 38.0,
    "codes": [
     "Grinder: points are scarce, rushing TDs beat receiving TDs.",
-    "Model and market split by 18 pts: trust the market first."
+    "Model and market split by 9 pts: trust the market first."
    ]
   }
  ]
