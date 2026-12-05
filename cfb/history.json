@@ -2758,7 +2758,7 @@
   "team": "Buffalo",
   "line": 7.5,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "14|ml|401869534",
@@ -2791,7 +2791,7 @@
   "team": "Buffalo",
   "line": null,
   "ml": 255,
-  "result": null
+  "result": "L"
  },
  {
   "k": "14|td|401869532|A'Marion Peterson",
@@ -2813,7 +2813,7 @@
   "team": "Boise State",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "14|td|401869535|Kam Davis",
@@ -2824,7 +2824,7 @@
   "team": "Liberty",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "14|td|401869533|Wayshawn Parker",
@@ -2835,7 +2835,7 @@
   "team": "Utah",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "14|td|401869534|Charlie Becker",
@@ -2868,7 +2868,7 @@
   "team": "Toledo",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "14|td|401869533|Braden Pegan",
@@ -2879,7 +2879,7 @@
   "team": "Utah",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "14|td|401869542|Rasean Jones",
@@ -2890,7 +2890,7 @@
   "team": "Boise State",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "14|td|401858318|Mark Fletcher Jr.",
@@ -2901,7 +2901,7 @@
   "team": "Miami",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "W"
  },
  {
   "k": "14|td|401869534|Wayne Knight",
@@ -2923,7 +2923,7 @@
   "team": "New Mexico",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "14|ml|401869545",
@@ -2934,6 +2934,72 @@
   "team": "Texas",
   "line": null,
   "ml": 275,
+  "result": null
+ },
+ {
+  "k": "14|td|401869534|Nick Marsh",
+  "week": 14,
+  "type": "td",
+  "gid": 401869534,
+  "pick": "Nick Marsh",
+  "team": "Indiana",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869534|Turbo Richard",
+  "week": 14,
+  "type": "td",
+  "gid": 401869534,
+  "pick": "Turbo Richard",
+  "team": "Indiana",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869532|Justin Stevenson",
+  "week": 14,
+  "type": "td",
+  "gid": 401869532,
+  "pick": "Justin Stevenson",
+  "team": "North Texas",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869532|Mekhi Anderson",
+  "week": 14,
+  "type": "td",
+  "gid": 401869532,
+  "pick": "Mekhi Anderson",
+  "team": "UTSA",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869532|Will Henderson III",
+  "week": 14,
+  "type": "td",
+  "gid": 401869532,
+  "pick": "Will Henderson III",
+  "team": "UTSA",
+  "line": null,
+  "ml": null,
+  "result": null
+ },
+ {
+  "k": "14|td|401869532|Brendon Haygood",
+  "week": 14,
+  "type": "td",
+  "gid": 401869532,
+  "pick": "Brendon Haygood",
+  "team": "North Texas",
+  "line": null,
+  "ml": null,
   "result": null
  }
 ]
