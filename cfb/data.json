@@ -1,146 +1,67 @@
 {
- "updated": "2026-12-05T21:14+00:00",
- "week": 14,
- "spread": [
-  {
-   "game": "UCLA @ Indiana",
-   "pick": "UCLA +14.5",
-   "edge": 3.6,
-   "start": "2026-12-06T01:00:00.000Z",
-   "gid": 401869534,
-   "team": "UCLA",
-   "line": 14.5
-  }
- ],
- "ml": [
-  {
-   "game": "UCLA @ Indiana",
-   "pick": "UCLA +460",
-   "ev": 17.7,
-   "p": 21,
-   "start": "2026-12-06T01:00:00.000Z",
-   "gid": 401869534,
-   "team": "UCLA",
-   "ml": 460
-  },
-  {
-   "game": "North Texas @ UTSA",
-   "pick": "North Texas +164",
-   "ev": 6.6,
-   "p": 40,
-   "start": "2026-12-06T01:00:00.000Z",
-   "gid": 401869532,
-   "team": "North Texas",
-   "ml": 164
-  }
- ],
+ "updated": "2026-12-06T21:11+00:00",
+ "week": 15,
+ "spread": [],
+ "ml": [],
  "td": [
   {
-   "player": "A'Marion Peterson",
-   "team": "UTSA",
-   "game": "North Texas @ UTSA",
-   "p": 75,
-   "fair": "-295",
-   "gid": 401869532
+   "player": "Jackson Gutierrez",
+   "team": "Navy",
+   "game": "Navy @ Army",
+   "p": 67,
+   "fair": "-202",
+   "gid": 401862844
   },
   {
-   "player": "Jahiem White",
-   "team": "North Texas",
-   "game": "North Texas @ UTSA",
-   "p": 62,
-   "fair": "-166",
-   "gid": 401869532
+   "player": "Cale Hellums",
+   "team": "Army",
+   "game": "Navy @ Army",
+   "p": 65,
+   "fair": "-189",
+   "gid": 401862844
   },
   {
-   "player": "Charlie Becker",
-   "team": "Indiana",
-   "game": "UCLA @ Indiana",
-   "p": 59,
-   "fair": "-142",
-   "gid": 401869534
+   "player": "Godspower Nwawuihe",
+   "team": "Army",
+   "game": "Navy @ Army",
+   "p": 27,
+   "fair": "+267",
+   "gid": 401862844
   },
   {
-   "player": "Nick Marsh",
-   "team": "Indiana",
-   "game": "UCLA @ Indiana",
-   "p": 47,
-   "fair": "+113",
-   "gid": 401869534
+   "player": "Zach Mundell",
+   "team": "Army",
+   "game": "Navy @ Army",
+   "p": 23,
+   "fair": "+329",
+   "gid": 401862844
   },
   {
-   "player": "Wayne Knight",
-   "team": "UCLA",
-   "game": "UCLA @ Indiana",
-   "p": 46,
-   "fair": "+115",
-   "gid": 401869534
+   "player": "Braxton Woodson",
+   "team": "Navy",
+   "game": "Navy @ Army",
+   "p": 21,
+   "fair": "+368",
+   "gid": 401862844
   },
   {
-   "player": "Turbo Richard",
-   "team": "Indiana",
-   "game": "UCLA @ Indiana",
-   "p": 36,
-   "fair": "+180",
-   "gid": 401869534
-  },
-  {
-   "player": "Justin Stevenson",
-   "team": "North Texas",
-   "game": "North Texas @ UTSA",
-   "p": 35,
-   "fair": "+184",
-   "gid": 401869532
-  },
-  {
-   "player": "Mekhi Anderson",
-   "team": "UTSA",
-   "game": "North Texas @ UTSA",
-   "p": 33,
-   "fair": "+201",
-   "gid": 401869532
-  },
-  {
-   "player": "Will Henderson III",
-   "team": "UTSA",
-   "game": "North Texas @ UTSA",
-   "p": 33,
-   "fair": "+201",
-   "gid": 401869532
-  },
-  {
-   "player": "Brendon Haygood",
-   "team": "North Texas",
-   "game": "North Texas @ UTSA",
-   "p": 28,
-   "fair": "+259",
-   "gid": 401869532
-  },
-  {
-   "player": "Anthony Woods",
-   "team": "UCLA",
-   "game": "UCLA @ Indiana",
-   "p": 22,
-   "fair": "+353",
-   "gid": 401869534
-  },
-  {
-   "player": "Semaj Morgan",
-   "team": "UCLA",
-   "game": "UCLA @ Indiana",
-   "p": 15,
-   "fair": "+552",
-   "gid": 401869534
+   "player": "Jordan Collins",
+   "team": "Navy",
+   "game": "Navy @ Army",
+   "p": 17,
+   "fair": "+472",
+   "gid": 401862844
   }
  ],
  "cheats": [
   {
-   "game": "UCLA @ Indiana",
-   "start": "2026-12-06T01:00:00.000Z",
-   "line": "Indiana -14.5",
-   "total": 40.0,
+   "game": "Navy @ Army",
+   "start": "2026-12-12T20:00:00.000Z",
+   "line": "Army -1.0",
+   "total": 38.0,
    "codes": [
     "Grinder: points are scarce, rushing TDs beat receiving TDs.",
-    "Model and market split by 10 pts: trust the market first."
+    "Toss-up: the moneyline price matters more than the side."
    ]
   }
  ]
