@@ -1,55 +1,66 @@
 {
- "updated": "2026-12-06T21:11+00:00",
+ "updated": "2026-12-10T04:01+00:00",
  "week": 15,
  "spread": [],
- "ml": [],
+ "ml": [
+  {
+   "game": "Navy @ Army",
+   "pick": "Navy -105",
+   "ev": 4.9,
+   "p": 54,
+   "start": "2026-12-12T20:00:00.000Z",
+   "gid": 401862844,
+   "team": "Navy",
+   "ml": -105
+  }
+ ],
  "td": [
   {
    "player": "Jackson Gutierrez",
    "team": "Navy",
    "game": "Navy @ Army",
-   "p": 67,
-   "fair": "-202",
+   "p": 68,
+   "fair": "-214",
    "gid": 401862844
   },
   {
    "player": "Cale Hellums",
    "team": "Army",
    "game": "Navy @ Army",
-   "p": 65,
-   "fair": "-189",
+   "p": 62,
+   "fair": "-164",
    "gid": 401862844
   },
   {
    "player": "Godspower Nwawuihe",
    "team": "Army",
    "game": "Navy @ Army",
-   "p": 27,
-   "fair": "+267",
+   "p": 25,
+   "fair": "+295",
    "gid": 401862844
   },
   {
    "player": "Zach Mundell",
    "team": "Army",
    "game": "Navy @ Army",
-   "p": 23,
-   "fair": "+329",
+   "p": 22,
+   "fair": "+363",
    "gid": 401862844
   },
   {
    "player": "Braxton Woodson",
    "team": "Navy",
    "game": "Navy @ Army",
-   "p": 21,
-   "fair": "+368",
+   "p": 22,
+   "fair": "+355",
    "gid": 401862844
   },
   {
    "player": "Jordan Collins",
    "team": "Navy",
    "game": "Navy @ Army",
-   "p": 17,
-   "fair": "+472",
+   "p": 18,
+   "fair": "+455",
    "gid": 401862844
   }
  ],
@@ -57,8 +68,8 @@
   {
    "game": "Navy @ Army",
    "start": "2026-12-12T20:00:00.000Z",
-   "line": "Army -1.0",
-   "total": 38.0,
+   "line": "Navy -2.5",
+   "total": 37.0,
    "codes": [
     "Grinder: points are scarce, rushing TDs beat receiving TDs.",
     "Toss-up: the moneyline price matters more than the side."
