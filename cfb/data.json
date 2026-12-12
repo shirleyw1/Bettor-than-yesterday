@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10T04:01+00:00",
+ "updated": "2026-12-12T06:28+00:00",
  "week": 15,
  "spread": [],
  "ml": [
   {
    "game": "Navy @ Army",
    "pick": "Navy -105",
-   "ev": 4.9,
-   "p": 54,
+   "ev": 6.8,
+   "p": 55,
    "start": "2026-12-12T20:00:00.000Z",
    "gid": 401862844,
    "team": "Navy",
@@ -20,7 +20,7 @@
    "team": "Navy",
    "game": "Navy @ Army",
    "p": 68,
-   "fair": "-214",
+   "fair": "-217",
    "gid": 401862844
   },
   {
@@ -28,7 +28,7 @@
    "team": "Army",
    "game": "Navy @ Army",
    "p": 62,
-   "fair": "-164",
+   "fair": "-162",
    "gid": 401862844
   },
   {
@@ -36,15 +36,7 @@
    "team": "Army",
    "game": "Navy @ Army",
    "p": 25,
-   "fair": "+295",
-   "gid": 401862844
-  },
-  {
-   "player": "Zach Mundell",
-   "team": "Army",
-   "game": "Navy @ Army",
-   "p": 22,
-   "fair": "+363",
+   "fair": "+298",
    "gid": 401862844
   },
   {
@@ -52,7 +44,15 @@
    "team": "Navy",
    "game": "Navy @ Army",
    "p": 22,
-   "fair": "+355",
+   "fair": "+351",
+   "gid": 401862844
+  },
+  {
+   "player": "Zach Mundell",
+   "team": "Army",
+   "game": "Navy @ Army",
+   "p": 21,
+   "fair": "+367",
    "gid": 401862844
   },
   {
@@ -60,7 +60,7 @@
    "team": "Navy",
    "game": "Navy @ Army",
    "p": 18,
-   "fair": "+455",
+   "fair": "+451",
    "gid": 401862844
   }
  ],
@@ -68,7 +68,7 @@
   {
    "game": "Navy @ Army",
    "start": "2026-12-12T20:00:00.000Z",
-   "line": "Navy -2.5",
+   "line": "Navy -3.0",
    "total": 37.0,
    "codes": [
     "Grinder: points are scarce, rushing TDs beat receiving TDs.",
