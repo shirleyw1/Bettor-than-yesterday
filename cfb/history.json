@@ -3011,7 +3011,7 @@
   "team": "Navy",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "15|td|401862844|Cale Hellums",
@@ -3022,7 +3022,7 @@
   "team": "Army",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "15|td|401862844|Godspower Nwawuihe",
@@ -3033,7 +3033,7 @@
   "team": "Army",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "15|td|401862844|Zach Mundell",
@@ -3044,7 +3044,7 @@
   "team": "Army",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "15|td|401862844|Braxton Woodson",
@@ -3055,7 +3055,7 @@
   "team": "Navy",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "15|td|401862844|Jordan Collins",
@@ -3066,7 +3066,7 @@
   "team": "Navy",
   "line": null,
   "ml": null,
-  "result": null
+  "result": "L"
  },
  {
   "k": "15|ml|401862844",
@@ -3077,6 +3077,6 @@
   "team": "Navy",
   "line": null,
   "ml": -105,
-  "result": null
+  "result": "L"
  }
 ]
